@@ -108,6 +108,11 @@ Zbyněk Vanžura — projects and tools
   dialect, indentation, and layout rules — see formatted SQL live. Built
   with Python and PySide6, no command-line knowledge required.
 
+- Zygos — https://zygos.80.cz
+  Desktop app that keeps your smart scale's data locally. Weight, body
+  composition and children's growth for the whole household — no
+  account, no cloud.
+
 ### Web Apps
 
 - Lumifex — https://lumifex.80.cz
